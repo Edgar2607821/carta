@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta name="theme-color" content="#100f17" />
+    <title>Caminemos sin rumbo · Para Mariana</title>
+    <link rel="stylesheet" href="estilo.css" />
+  </head>
+  <body>
+    <div id="stage">
+      <div id="ambience"></div>
+      <div id="flat"></div>
+      <div id="gl"></div>
+      <div id="drift" aria-hidden="true"></div>
+      <div id="carousel"></div>
+      <div id="veil"></div>
+      <div id="grain"></div>
+      <canvas id="trail" aria-hidden="true"></canvas>
+      <div id="location" aria-hidden="true">
+        <span id="town"></span>
+        <span id="address"></span>
+        <div class="pin"></div>
+        <b></b>
+      </div>
+      <main>
+        <section id="cover">
+          <span class="eyebrow"></span>
+          <h1></h1>
+          <p></p>
+        </section>
+        <section id="letter">
+          <div id="caption">
+            <span class="eyebrow"></span>
+            <h2></h2>
+          </div>
+          <div id="body">
+            <p></p>
+            <div id="memo">
+              <strong></strong>
+              <p></p>
+            </div>
+          </div>
+        </section>
+        <section id="ending">
+          <span class="eyebrow"></span>
+          <h2></h2>
+          <p></p>
+        </section>
+      </main>
+      <header>
+        <button id="home" aria-label="Volver a la portada">E<span>&</span>M</button>
+        <span class="recipient">Para Mariana</span>
+        <button id="menu" aria-label="Índice de recuerdos" aria-haspopup="dialog">
+          <span>Índice</span><i></i>
+        </button>
+      </header>
+      <footer>
+        <span class="date">27 · XI · 2026</span>
+        <button id="hint"><span></span><i></i></button>
+        <div id="measure" aria-hidden="true">
+          <span id="now">01</span><b><i></i></b><span id="count"></span>
+        </div>
+      </footer>
+      <div id="bar"></div>
+      <button id="song" hidden aria-pressed="false"></button><audio id="audio" preload="none" loop></audio>
+    </div>
+    <div id="path" aria-hidden="true"></div>
+    <dialog id="index">
+      <div class="dialogHead">
+        <span>Índice</span><button class="close" aria-label="Cerrar índice">×</button>
+      </div>
+      <nav></nav>
+    </dialog>
+    <dialog id="zoom">
+      <button class="close" aria-label="Cerrar fotografía o video">×</button>
+      <div id="full"></div>
+    </dialog>
+    <noscript>Activa JavaScript para recorrer esta carta.</noscript>
+    <script src="three.js"></script>
+    <script src="texturas.js"></script>
+    <script src="historia.js"></script>
+    <script src="modelo.js"></script>
+    <script src="universo.js"></script>
+    <script src="viaje.js"></script>
+  </body>
+</html>
